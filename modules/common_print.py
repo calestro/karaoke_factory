@@ -71,21 +71,11 @@ def print_help() -> None:
 
 
 def print_support() -> None:
-    """Print support text"""
     print()
-    print(
-        f"{ULTRASINGER_HEAD} {gold_highlighted('Do you like UltraSinger? Want it to be even better? Then help with your')} {light_blue_highlighted('support')}{gold_highlighted('!')}"
-    )
-    print(
-        f"{ULTRASINGER_HEAD} See project page -> https://github.com/rakuri255/UltraSinger"
-    )
-    print(
-        f"{ULTRASINGER_HEAD} {gold_highlighted('This will help a lot to keep this project alive and improved.')}"
-    )
+   
 
 
 def print_version(app_version: str) -> None:
-    """Print version text"""
     versiontext = (f"UltraSinger Version: {app_version}")    
     starquant = "*" * len(versiontext) # set star number to length of version
     print()

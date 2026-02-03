@@ -17,10 +17,9 @@ def add_metadata_to_stream(stream, artist: str, title: str, bpm: int):
 
 def add_midi_segments_to_stream(stream, midi_segments: list[MidiSegment]):
     for segment in midi_segments:
-        # Convert the note name to a music21 note
+
         m21_note = note.Note(replace_unsupported_accidentals(segment.note))
 
-        # Calculate the note's duration in quarter lengths
         note_duration = segment.end - segment.start
         note_quarter = round_to_nearest_quarter(note_duration)
         if(note_quarter == 0):
