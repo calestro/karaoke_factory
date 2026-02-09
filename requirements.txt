@@ -1,0 +1,36 @@
+# Core and Utilities
+dataclasses-json
+rich
+tqdm
+packaging
+unidecode
+inputimeout
+
+# Audio Processing
+librosa
+pydub
+scipy
+soundfile
+music21
+langcodes
+
+# AI and Machine Learning
+torch
+tensorflow
+whisperx
+demucs
+crepe
+
+# Image and Video
+Pillow
+yt-dlp
+ffmpeg-python
+
+# Data and APIs
+python-levenshtein
+musicbrainzngs
+pyhyphen
+num2words
+pretty_midi
+numpy
+matplotlib
